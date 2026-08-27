@@ -12,8 +12,12 @@ build/
 .env.*.local
 
 # Runtime data
+data/
+backend/data/
 *.db
 *.db-journal
+*.db-wal
+*.db-shm
 *.sqlite
 *.sqlite3
 
